@@ -1,0 +1,4 @@
+numpy
+tensorflow[and-cuda]
+matplotlib
+keras
